@@ -1,6 +1,6 @@
 {
   "maintenance": false,
-  "min_supported": "1.1.0",
-  "latest": "1.1.0",
+  "min_supported": "1.2.0",
+  "latest": "1.2.0",
   "block_message": "A new version of Pixply is available. Please update to continue."
 }
